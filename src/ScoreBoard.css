@@ -1,0 +1,50 @@
+.scoreboard-container {
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  padding: 32px;
+  border-radius: 20px;
+  max-width: 550px;
+  margin: 30px auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.13);
+}
+
+.sb-title {
+  text-align: center;
+  color: #480e2b;
+  margin-bottom: 18px;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.sb-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255,255,255,0.95);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.sb-table th, .sb-table td {
+  padding: 14px 10px;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.sb-table th {
+  background: #822434;
+  color: #fff;
+}
+
+.sb-table tr {
+  border-bottom: 1px solid #fbeee6;
+  transition: background 0.3s;
+}
+
+.sb-table tr.highlight, .sb-table tr:hover {
+  background: #ffd70044;
+  font-weight: 600;
+}
+
+.sb-table td {
+  color: #222;
+}
